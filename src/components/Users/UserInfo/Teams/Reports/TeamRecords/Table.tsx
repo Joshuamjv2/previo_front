@@ -574,7 +574,8 @@ export default function UserTeamRecords() {
                     back_path="/teams"
                     searchableColumns={[
                         { key: "athlete", label: "Athlete" },
-                        { key: "activity", label: "Test" }
+                        { key: "activity", label: "Test" },
+                        { key: "created_at", label: "Date" }
                     ]}
                 />
             )}
